@@ -1,1 +1,2 @@
 - ¿Cómo crear desde cero un proyecto scala?
+-- ¿Qué herramienta de ciclo de vida usamos? ¿sbt? ¿maven?
