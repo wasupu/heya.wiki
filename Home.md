@@ -4,8 +4,15 @@ Welcome to the wasupu wiki!
 
 ## Resources
 
-### For construct a prototype
+### References to construct a prototype
 
 * [Lego mindstorms](http://www.lego.com/en-us/mindstorms/?domainredir=mindstorms.lego.com)
 * [Mindstorms in javascript](http://andrew.ghost.io/hacking-lego-mindstorms-ev3-with-javascript/)
+* [Mindstorms in Java](http://www.lejos.org/)
+* [Mindstorms in C++](http://lejos-osek.sourceforge.net/api.htm)
 * [Arduino robot](http://www.cetronic.es/sqlcommerce/disenos/plantilla1/seccion/producto/DetalleProducto.jsp?idIdioma=&idTienda=93&codProducto=151185049&cPath=1339&gclid=CITUifeahcICFSrHtAod70MADw)
+
+### Available physical resources
+
+* 1 RCX 1.0 brick
+* 1 NXT Brick
