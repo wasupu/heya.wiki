@@ -8,3 +8,12 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
 * Mejor algoritmo para poder recorrer el espacio.
 * Tipos de sensores que embarcaremos.
 * Como simular la batería para calcular la energía que gasta el robot.
+* Identificación del robot (individuo), y del enjambre o parte (colectivo y sub-colectivos).
+* Cómo definir el objetivo del individuo, de sub-colectivos y del colectivo.
+** Cómo definir la "satisfacción" del robot por la tarea cumplida (individual y colectiva)
+** Cómo definir objetivos a diferentes niveles (órdenes recibidas, objetivos temporales tácticos, objetivos estructurales como conservación de la energía)
+** Transferencia de objetivos
+** Asignación de objetivos (request for candidates, availability, best candidate)
+** Transmisión de resultados / satisfacción
+* Registro y catalogación de funcionalidades disponibles por individuo / sub-colectivo
+* Algoritmos de planificación para evaluación dinámica de alternativas.
