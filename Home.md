@@ -2,6 +2,11 @@ Welcome to the wasupu wiki!
 
 [[Brainstorming]]
 
+##Roadmap
+
+The roadmap of the project
+
+[[roadmap]]
 ## Resources
 
 ### References to construct a prototype
