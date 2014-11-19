@@ -23,3 +23,4 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
 * [Aprende](http://learnxinyminutes.com/docs/scala/) Scala en 10 minutos
 * [Chuleta](http://docs.scala-lang.org/cheatsheets/) de Scala
 * [Ejemplo](http://blog.papauschek.com/2014/02/scala-akka-workshop-evolving-robot-actor-cluster/) de robot con Scala y Akka 
+* [Scala y Mindstorms](http://stackoverflow.com/questions/7620137/can-i-develop-lego-mindstorms-in-scala) en StackOverflow
