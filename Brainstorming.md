@@ -17,3 +17,7 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
   * Transmisión de resultados / satisfacción
 * Registro y catalogación de funcionalidades disponibles por individuo / sub-colectivo
 * Algoritmos de planificación para evaluación dinámica de alternativas.
+
+# Referencias externas
+
+* Ejemplo de robot con Scala y Akka [Ejemplo](http://blog.papauschek.com/2014/02/scala-akka-workshop-evolving-robot-actor-cluster/)
