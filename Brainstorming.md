@@ -20,4 +20,4 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
 
 # Referencias externas
 
-* Ejemplo de robot con Scala y Akka [Ejemplo](http://blog.papauschek.com/2014/02/scala-akka-workshop-evolving-robot-actor-cluster/)
+* [Ejemplo](http://blog.papauschek.com/2014/02/scala-akka-workshop-evolving-robot-actor-cluster/) de robot con Scala y Akka 
