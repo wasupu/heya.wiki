@@ -1,12 +1,9 @@
 Welcome to the wasupu wiki!
 
-[[Brainstorming]]
+The target of the project is explore [Europa](http://en.wikipedia.org/wiki/Europa_(moon)) the  Galilean satellite of Jupiter. Why Europa?, our target is find life out of the earth planet, the posible existence of liquid water under the ice in Europa make it the more prometedor place in solar system to find it.
 
-##Roadmap
+How can make real this idea, you can read the detailed [[roadmap]].
 
-The roadmap of the project
-
-[[roadmap]]
 ## Resources
 
 ### References to construct a prototype
@@ -21,3 +18,7 @@ The roadmap of the project
 
 * 1 RCX 1.0 brick
 * 1 NXT Brick
+
+## Brainstorming
+
+[[Brainstorming]]
