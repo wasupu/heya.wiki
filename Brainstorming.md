@@ -6,9 +6,11 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
 # Funcionales
 
 * Mejor algoritmo para poder recorrer el espacio.
+* Manera en que cada uno de los robots determina su posición en lugares donde de no hay brújula o referencias externas.
 * Tipos de sensores que embarcaremos.
 * Como simular la batería para calcular la energía que gasta el robot.
 * Identificación del robot (individuo), y del enjambre o parte (colectivo y sub-colectivos).
+* Mecanismos de cálculo en grid para realizar operaciones complejas entre los diferentes miembros del colectivo.
 * Cómo definir el objetivo del individuo, de sub-colectivos y del colectivo.
   * Cómo definir la "satisfacción" del robot por la tarea cumplida (individual y colectiva)
   * Cómo definir objetivos a diferentes niveles (órdenes recibidas, objetivos temporales tácticos, objetivos estructurales como conservación de la energía)
@@ -17,6 +19,7 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
   * Transmisión de resultados / satisfacción
 * Registro y catalogación de funcionalidades disponibles por individuo / sub-colectivo
 * Algoritmos de planificación para evaluación dinámica de alternativas.
+
 
 # Referencias externas
 
