@@ -8,6 +8,10 @@ How can make real this idea?, you could be read the detailed [[roadmap]]. But br
 
 ## Resources
 
+## Books
+
+* Swarm Intelligence. James Kennedy,James F. Kennedy,Russell C. Eberhart
+
 ### References to construct a prototype
 
 * [Lego mindstorms](http://www.lego.com/en-us/mindstorms/?domainredir=mindstorms.lego.com)
