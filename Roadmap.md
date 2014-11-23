@@ -5,16 +5,20 @@ This page describe the high level roadmap of the wasupu project.
 Test robots in a plain, square, walled world. Like a room.
 
 ##### Milestones
-###### Simulate one robot in a virtual world.
+###### Simulate one robot in a square virtual world.
 
 ###### _Targets_
+
+* Develop a virtual robot with the following features:
+ *  
 
 ###### _Goals_
 
 * Learn scala program language.
 * Learn how construct, design and test an scala program.
 * Learn actor's system and how to use it to simulate robot.
-* Learn algorithms  
+* Learn algorithms for position the robot inside the world.
+* Learn algorithms for explore the world.  
 
 ###### Prototype using lego midstorms the robot design and virtual tested in heya. Test it a empty room of a house.
 ###### _Targets_
