@@ -4,11 +4,11 @@ The target of the project is explore [Europa](http://en.wikipedia.org/wiki/Europ
 
 How can make real this idea?, you could be read the detailed [[roadmap]]. But briefly:
 
-**Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.**
+** Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.**
 
 ## Resources
 
-## Books
+### Books
 
 * Swarm Intelligence. James Kennedy,James F. Kennedy,Russell C. Eberhart
 
