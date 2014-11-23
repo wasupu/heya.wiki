@@ -6,8 +6,15 @@ Test robots in a plain, square, walled world. Like a room.
 
 ##### Milestones
 ###### Simulate one robot in a virtual world.
+
 ###### _Targets_
+
 ###### _Goals_
+
+* Learn scala program language.
+* Learn how construct, design and test an scala program.
+* Learn actor's system and how to use it to simulate robot.
+* Learn algorithms  
 
 ###### Prototype using lego midstorms the robot design and virtual tested in heya. Test it a empty room of a house.
 ###### _Targets_
