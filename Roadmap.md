@@ -1,6 +1,32 @@
 This page describe the high level roadmap of the wasupu project. 
 
-* Heya, simulation of one autonomous robot in a plain, square, walled world.
-* Heya comes alive, prototype using lego midstorms the robot design and virtual tested in heya. Test it a empty room of a house.
-* one autonomous robot in a plain, any geometric, wallet world.
-* prototype one autonomous robot in a plain, any geometric, wallet world. Test it in a house.
+#### Phase 1: Heya
+
+Test robots in a plain, square, walled world. Like a room.
+
+##### Milestones
+###### Simulate one robot in a virtual world.
+###### _Targets_
+###### _Goals_
+
+###### Prototype using lego midstorms the robot design and virtual tested in heya. Test it a empty room of a house.
+###### _Targets_
+###### _Goals_
+
+###### Simulate multiple robots collaborating to explore.
+###### _Targets_
+###### _Goals_
+
+#### Phase 2: Ie
+
+Test robots in a plain, any geometric, wallet world. Like a house.
+
+##### Milestones
+
+###### One autonomous robot in a plain, any geometric, wallet world.
+###### _Targets_
+###### _Goals_
+
+###### Prototype one autonomous robot in a plain, any geometric, wallet world. Test it in a house.
+###### _Targets_
+###### _Goals_
