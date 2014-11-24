@@ -29,4 +29,4 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
 * [Scala y Mindstorms](http://stackoverflow.com/questions/7620137/can-i-develop-lego-mindstorms-in-scala) en StackOverflow
 
 # Target Oriented Programming (TOP)
-TOP aims to be a higher abstraction than Actor pattern. Dig into the details in its own page.
+TOP aims to be a higher abstraction than Actor pattern. Dig into the details in [its own page](https://github.com/wasupu/heya/wiki/TOP-(Target-Oriented-Programming)).
