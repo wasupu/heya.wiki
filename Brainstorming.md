@@ -1,8 +1,8 @@
-# Técnicas
+# Technical
 * ¿Cómo crear desde cero un proyecto scala?
 * ¿Qué herramienta de ciclo de vida usamos? ¿sbt? ¿maven?
 Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
-* Genetic algoritm and programming to develop new robot generations.
+* Genetic algorithm and programming to develop new robot generations.
 * 
 
 
@@ -31,5 +31,3 @@ Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
 * [Ejemplo](http://blog.papauschek.com/2014/02/scala-akka-workshop-evolving-robot-actor-cluster/) de robot con Scala y Akka 
 * [Scala y Mindstorms](http://stackoverflow.com/questions/7620137/can-i-develop-lego-mindstorms-in-scala) en StackOverflow
 
-# Target Oriented Programming (TOP)
-TOP aims to be a higher abstraction than Actor pattern. Dig into the details in [its own page](https://github.com/wasupu/heya/wiki/TOP-(Target-Oriented-Programming)).
