@@ -16,4 +16,4 @@ TOP (Target Oriented Programming) expands the Actor pattern in a higher abstract
 
 * All resources (which are dynamic in number, capabilities and availability) will rely in sort of a **Multi Operative System or MOS** which will offer some primitives to handle resource location, communication, allocation/reservation, execution/target-ization, and so on, in several ways (topologies, architectural implementations) according to the number of available Actors and Capabilities (broadcasting when they are few, centralizing when they are enough, decentralizing when they are too many).
 
-There's a ever-evolving diagram [here](https://docs.google.com/presentation/d/1QyeBs7_SLMdeNhPlgIB-OjN6DZkB-4JQEe9jMf5JI88/edit#slide=id.g4cecfa50d_00).
+There's an ever-evolving diagram [here](https://docs.google.com/presentation/d/1QyeBs7_SLMdeNhPlgIB-OjN6DZkB-4JQEe9jMf5JI88/edit#slide=id.g4cecfa50d_00).
