@@ -14,6 +14,6 @@ TOP (Target Oriented Programming) expands the Actor pattern in a higher abstract
 
 * Each Target will have a Data linked to the quantification of its completion, called **Satisfaction**. Every Actor will handle an **ActorSatisfaction** as a Target average Satisfaction weighted by its Criteria evaluation. All Satisfactions are applicable to the quantification feedback.
 
-* All resources (which are dynamic in number, capabilities and availability) will rely in sort of a **Multi Operative System or MOS** which will offer some primitives to handle resource location, communication, allocation/reservation, execution/target-ization, and so on, in several ways (topologies, architectural implementations) according to the number of available Actors and Capabilities (broadcasting when they are few, centralizing when they are enough, decentralizing when they are too many).
+* All resources (which are dynamic in number, capabilities and availability) will rely in sort of a **TOP Operative System** or **TOPOS** which will offer some primitives to handle resource location, communication, allocation/reservation, execution/target-ization, and so on, in several ways (topologies, architectural implementations) according to the number of available Actors and Capabilities (broadcasting when they are few, centralizing when they are enough, decentralizing when they are too many).
 
 There's an ever-evolving diagram [here](https://docs.google.com/presentation/d/1QyeBs7_SLMdeNhPlgIB-OjN6DZkB-4JQEe9jMf5JI88/edit#slide=id.g4cecfa50d_00).
