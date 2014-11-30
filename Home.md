@@ -1,10 +1,7 @@
-Welcome to the wasupu wiki!
+Welcome to the heya wiki!
 
-The target of the project is explore [Europa](http://en.wikipedia.org/wiki/Europa_(moon)) the  Galilean satellite of Jupiter. Why Europa?, our target is find life out of the earth planet, the posible existence of liquid water under the ice in Europa make it the more promising place in solar system to find it.
+This is the first little step of [wasupu project] (https://github.com/wasupu/wasupu/wiki)
 
-How can make real this idea?, you could be read the detailed [roadmap](https://github.com/wasupu/wasupu/wiki/roadmap). But briefly:
-
-**Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.**
 
 ## Target Oriented Programming (TOP)
 TOP aims to be a higher abstraction than Actor pattern. Dig into the details in [its own page](https://github.com/wasupu/heya/wiki/TOP-(Target-Oriented-Programming)).
