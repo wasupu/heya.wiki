@@ -2,12 +2,12 @@
 
 ### One single robot that follows external instructions  
 
-### _Targets_
+###### _Targets_
 
 * Define a square, limited by walls world
 * Create a virtual robot, that follow external commands
 
-### _Goals_
+###### _Goals_
 
 * Learn scala program language.
 * Learn how construct, design and test an scala program.
@@ -15,12 +15,12 @@
 
 ### Simulate one robot in a square virtual world.
 
-### _Targets_
+###### _Targets_
 
 * Develop a virtual robot with the following features:
  *  
 
-### _Goals_
+###### _Goals_
 
 * Learn algorithms for position the robot inside the world.
 * Learn algorithms for explore the world.  
