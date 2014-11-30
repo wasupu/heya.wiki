@@ -1,33 +1,35 @@
 # Technical
-* ¿Cómo crear desde cero un proyecto scala?
-* ¿Qué herramienta de ciclo de vida usamos? ¿sbt? ¿maven?
-Sbt parece que utiliza apache ivy por debajo, y es compatible con maven.
+
+* How to create a Scala project from scratch?
+* Which Life Cycle tool should we use? sbt? maven?
+Sbt seems to use apache ivy underneath, and it is maven compatible.
 * Genetic algorithm and programming to develop new robot generations.
 * 
 
 
-# Funcionales
+# Functional
 
-* Mejor algoritmo para poder recorrer el espacio.
-* Manera en que cada uno de los robots determina su posición en lugares donde de no hay brújula o referencias externas.
-* Tipos de sensores que embarcaremos.
-* Como simular la batería para calcular la energía que gasta el robot.
-* Identificación del robot (individuo), y del enjambre o parte (colectivo y sub-colectivos).
-* Mecanismos de cálculo en grid para realizar operaciones complejas entre los diferentes miembros del colectivo.
-* Cómo definir el objetivo del individuo, de sub-colectivos y del colectivo.
-  * Cómo definir la "satisfacción" del robot por la tarea cumplida (individual y colectiva)
-  * Cómo definir objetivos a diferentes niveles (órdenes recibidas, objetivos temporales tácticos, objetivos estructurales como conservación de la energía)
-  * Transferencia de objetivos
-  * Asignación de objetivos (request for candidates, availability, best candidate)
-  * Transmisión de resultados / satisfacción
-* Registro y catalogación de funcionalidades disponibles por individuo / sub-colectivo
-* Algoritmos de planificación para evaluación dinámica de alternativas.
+* Optimal algorithm for space traversal.
+* A way for each robot to know its position in places where there's no magnetic field or external references.
+* Kind of sensors to ship in.
+* How to simulate batteries consumption to calculate robot's energy drain.
+* Identification of the full swarm, (collective), part of it (sub-collective) and each robot (individual).
+* Means for grid calculation to provide complex operations joining different collective member forces.
+* How to define collective, sub-collective and individual targets.
+  * How to define robot "satisfaction" due to target completion (individual and collective).
+  * How to define a target hierarchy (commanded orders, tactical temporal targets, structural targets like energy conservation).
+  * Target transfer
+  * Target assignment (request for candidates, availability, best candidate)
+  * Result / satisfaction transmission
+* Individual / sub-collective available functionalities register and catalog.
+* Planning algorithm to develop dynamical evaluation of alternatives.
 
 
-# Referencias externas
+# External references
 
-* [Aprende](http://learnxinyminutes.com/docs/scala/) Scala en 10 minutos
-* [Chuleta](http://docs.scala-lang.org/cheatsheets/) de Scala
-* [Ejemplo](http://blog.papauschek.com/2014/02/scala-akka-workshop-evolving-robot-actor-cluster/) de robot con Scala y Akka 
+* [Learn](http://learnxinyminutes.com/docs/scala/) Scala in 10 minutes (incomplete)
+* [Learn if you already knew Java](http://docs.scala-lang.org/tutorials/scala-for-java-programmers.html) trough the official documentation.
+* Scala [cheat sheet](http://docs.scala-lang.org/cheatsheets/).
+* [Example](http://blog.papauschek.com/2014/02/scala-akka-workshop-evolving-robot-actor-cluster/) of virtual robot using Scala and Akka 
 * [Scala y Mindstorms](http://stackoverflow.com/questions/7620137/can-i-develop-lego-mindstorms-in-scala) en StackOverflow
 
