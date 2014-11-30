@@ -2,7 +2,7 @@ Welcome to the wasupu wiki!
 
 The target of the project is explore [Europa](http://en.wikipedia.org/wiki/Europa_(moon)) the  Galilean satellite of Jupiter. Why Europa?, our target is find life out of the earth planet, the posible existence of liquid water under the ice in Europa make it the more promising place in solar system to find it.
 
-How can make real this idea?, you could be read the detailed [[roadmap]]. But briefly:
+How can make real this idea?, you could be read the detailed [roadmap](https://github.com/wasupu/wasupu/wiki/roadmap). But briefly:
 
 **Microrobots, many, small, low cost, autonomous robots. Swarm intelligence.**
 
