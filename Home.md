@@ -15,6 +15,7 @@ TOP aims to be a higher abstraction than Actor pattern. Dig into the details in 
 ### Courses
 
 * [Edx autonomous robots] (https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
+* [Artificial intelligence for robotics](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373)
 ### References to construct a prototype
 
 * [Lego mindstorms](http://www.lego.com/en-us/mindstorms/?domainredir=mindstorms.lego.com)
