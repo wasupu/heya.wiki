@@ -17,5 +17,10 @@ This page has notes about Introduction to Autonomous Mobile Robots:
 
 ### Legged mobile robots
 
+* Adaptability and manoeuvrability in rough terrain
+* Is capable of crossing a hole or chasm 
+* Potential to manipulate objects
+* The main disadvantages include power and mechanical complexity
+ 
 ### Wheeled mobile robots
 [Onmi wheel crab](https://www.youtube.com/watch?v=cTFnv3jHx3M)
