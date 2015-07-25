@@ -11,7 +11,10 @@ TOP aims to be a higher abstraction than Actor pattern. Dig into the details in 
 ### Books
 
 * Swarm Intelligence. James Kennedy,James F. Kennedy,Russell C. Eberhart
+* Introduction to Autonomous Mobile Robots (Intelligent Robotics and Autonomous Agents series) second edition Edition by Roland Siegwart  (Author), Illah Reza Nourbakhsh  (Author), Davide Scaramuzza (Author)
+### Courses
 
+* [Edx autonomous robots] (https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
 ### References to construct a prototype
 
 * [Lego mindstorms](http://www.lego.com/en-us/mindstorms/?domainredir=mindstorms.lego.com)
