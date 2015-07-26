@@ -23,4 +23,9 @@ This page has notes about Introduction to Autonomous Mobile Robots:
 * The main disadvantages include power and mechanical complexity
  
 ### Wheeled mobile robots
+
+####Different wheel arrange in a robot
+
+[Omni wheel](https://en.wikipedia.org/wiki/Omni_wheel)
+
 [Onmi wheel crab](https://www.youtube.com/watch?v=cTFnv3jHx3M)
