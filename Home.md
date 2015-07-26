@@ -12,7 +12,7 @@ TOP aims to be a higher abstraction than Actor pattern. Dig into the details in 
 
 * Swarm Intelligence. James Kennedy,James F. Kennedy,Russell C. Eberhart
 * Introduction to Autonomous Mobile Robots (Intelligent Robotics and Autonomous Agents series) second edition Edition by Roland Siegwart  (Author), Illah Reza Nourbakhsh  (Author), Davide Scaramuzza (Author) see [notes](Introduction to Autonomous Mobile Robots (Notes))
-* Designing Virtual Worlds by Richard Bartle (Autor)
+* Designing Virtual Worlds by Richard Bartle (Author)
 
 ### Courses
 
