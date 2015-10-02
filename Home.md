@@ -21,7 +21,7 @@ TOP aims to be a higher abstraction than Actor pattern. Dig into the details in 
 
 ### Conferences
 
-* [The making of XRobots](http://www.infoq.com/presentations/xrobotsutm_source=infoq&utm_medium=videos_homepage&utm_campaign=videos_row1)
+* [The making of XRobots](http://www.infoq.com/presentations/xrobots)
 
 ### References to construct a prototype
 
