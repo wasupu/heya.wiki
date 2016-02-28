@@ -18,6 +18,7 @@ TOP aims to be a higher abstraction than Actor pattern. Dig into the details in 
 
 * [Edx autonomous robots] (https://www.edx.org/course/autonomous-mobile-robots-ethx-amrx-0)
 * [Artificial intelligence for robotics](https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373) 
+* [Robotic specialization] (https://www.coursera.org/specializations/robotics)
 
 ### Conferences
 
@@ -30,6 +31,10 @@ TOP aims to be a higher abstraction than Actor pattern. Dig into the details in 
 * [Mindstorms in Java](http://www.lejos.org/)
 * [Mindstorms in C++](http://lejos-osek.sourceforge.net/api.htm)
 * [Arduino robot](http://www.cetronic.es/sqlcommerce/disenos/plantilla1/seccion/producto/DetalleProducto.jsp?idIdioma=&idTienda=93&codProducto=151185049&cPath=1339&gclid=CITUifeahcICFSrHtAod70MADw)
+
+### Scala libraries
+
+* [Machine learning] (http://www.scalanlp.org/) 
 
 ### Available physical resources
 
