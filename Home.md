@@ -23,6 +23,7 @@ TOP aims to be a higher abstraction than Actor pattern. Dig into the details in 
 ### Conferences
 
 * [The making of XRobots](http://www.infoq.com/presentations/xrobots)
+* [Machine learning controller. Video]  (https://www.youtube.com/watch?v=w2itwFJCgFQ)
 
 ### References to construct a prototype
 
